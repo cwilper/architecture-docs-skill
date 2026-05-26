@@ -1,0 +1,22 @@
+# [System Name] — Context
+
+## Purpose
+
+TBD
+
+## External Actors & Systems
+
+| Name | Type | Interaction |
+|---|---|---|
+| TBD | TBD | TBD |
+
+## Context Diagram
+
+```mermaid
+flowchart LR
+  user([End User]) --> system[System Name]
+```
+
+## Notes
+
+TBD

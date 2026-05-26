@@ -1,0 +1,18 @@
+# [System Name] — Architecture
+
+TBD — one or two sentences on what this system is and who uses it.
+
+## Documents
+
+| Document | What it answers |
+|---|---|
+| [context.md](context.md) | What is this system and what does it interact with? |
+| [containers.md](containers.md) | What are the major parts of this system? |
+| [deployment.md](deployment.md) | Where and how does this actually run? |
+| [decisions/](decisions/README.md) | Why is it built this way? |
+
+## Conventions
+
+- All diagrams are Mermaid in fenced code blocks.
+- Decisions are numbered, append-only ADRs under `decisions/`.
+- Documentation is concise by design; if something needs more detail, link out rather than expanding inline.

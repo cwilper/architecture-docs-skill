@@ -1,0 +1,22 @@
+# [System Name] — Containers
+
+## Overview
+
+TBD
+
+## Containers
+
+| Name | Technology | Responsibility |
+|---|---|---|
+| TBD | TBD | TBD |
+
+## Container Diagram
+
+```mermaid
+flowchart LR
+  tbd[TBD]
+```
+
+## Key Interactions
+
+- TBD
